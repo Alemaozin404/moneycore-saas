@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+* { box-sizing: border-box; }
+
+body {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(66,245,167,.18), transparent 34%),
+    radial-gradient(circle at 85% 15%, rgba(110,168,254,.18), transparent 32%),
+    #070B12;
+  color: white;
+}
+
+.input {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.06);
+  padding: 13px 14px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: rgba(66,245,167,.55);
+  box-shadow: 0 0 0 4px rgba(66,245,167,.08);
+}
+
+.card {
+  border: 1px solid rgba(255,255,255,.12);
+  background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.055));
+  backdrop-filter: blur(24px);
+  box-shadow: 0 24px 90px rgba(0,0,0,.35);
+  border-radius: 26px;
+}
+
+.btn {
+  border-radius: 16px;
+  padding: 12px 16px;
+  font-weight: 800;
+  transition: .2s ease;
+}
+
+.btn:hover { transform: translateY(-1px); }
+
+.btn-primary {
+  background: linear-gradient(135deg, #42F5A7, #9DFFCD);
+  color: #031014;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+.btn-ghost {
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.07);
+}
